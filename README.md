@@ -1,6 +1,6 @@
 <!-- Gradient Banner1 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&pause=1000&color=ffffff&center=true&width=700&lines=Hello%2C+World!;I+am+PhuocPerry;I want to leart everything..." alt="Typing SVG" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&pause=1000&color=ffffff&center=true&width=700&lines=Hello%2C+World!;I+am+PhuocPerry;I+want+to+leart+everything..." alt="Typing SVG" width="100%" />
 </p>
 
 
