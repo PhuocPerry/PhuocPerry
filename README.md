@@ -1,6 +1,6 @@
 <!-- Gradient Banner1 -->
 <p align="center">
-  <img src="[https://mineperry.com/github/index.php?v=v3817](https://i.ibb.co/prMgsPsL/image.png)" alt="Banner" width="100%">
+  ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=api-techcombank-iphone&fontSize=50&fontColor=ffffff&animation=fadeIn)
 </p>
 
 
