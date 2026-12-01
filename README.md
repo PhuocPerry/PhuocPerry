@@ -1,6 +1,6 @@
 <!-- Gradient Banner1 -->
 <p align="center">
-  ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=api-techcombank-iphone&fontSize=50&fontColor=ffffff&animation=fadeIn)
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=PhuocPerry&fontSize=50&fontColor=ffffff&animation=fadeIn" alt="Banner" width="100%" />
 </p>
 
 
